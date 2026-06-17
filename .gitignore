@@ -1,0 +1,24 @@
+# Binary
+deck
+deck.exe
+
+# Go build artifacts
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+tests/fixtures/
+
+# Generated cover script (keep cover.png, not the generator)
+generate_cover.py
+*.pyc
+__pycache__/
